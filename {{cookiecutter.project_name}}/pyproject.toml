@@ -1,0 +1,20 @@
+[build-system]
+requires = ["uv_build>=0.10.8,<0.11.0"]
+build-backend = "uv_build"
+
+[project]
+name = "{{ cookiecutter.project_slug }}"
+description = "{{ cookiecutter.description }}"
+authors = [
+    { name = "{{ cookiecutter.author_name }}", email = "{{ cookiecutter.author_email }}" },
+]
+readme = "README.md"
+license = { text = "{{ cookiecutter.license }}" }
+requires-python = ">={{ cookiecutter.python_version }}"
+version = "{{ cookiecutter.project_version }}"
+classifiers = [
+    "Development Status :: {{cookiecutter.development_status}}",
+    "License :: OSI Approved :: {{ cookiecutter.license }}",
+    "Programming Language :: Python :: {{ cookiecutter.python_version }}",
+]
+dependencies = []

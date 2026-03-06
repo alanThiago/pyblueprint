@@ -1,0 +1,29 @@
+{
+  "project_name": "python-tool",
+  "project_slug": "{{ cookiecutter.project_name | lower | replace(' ', '_') | replace('-', '_') }}",
+  "description": "A short description of the project.",
+  "author_name": "Author Name",
+  "author_email": "author@example.com",
+  "project_version": "0.0.0",
+  "python_version": "3.12",
+  "license": [
+    "MIT",
+    "Apache-2.0",
+    "none"
+  ],
+  "copyright_year": "{% now 'utc', '%Y' %}",
+  "development_status": [
+    "1 - Planning",
+    "2 - Pre-Alpha",
+    "3 - Alpha",
+    "4 - Beta",
+    "5 - Production/Stable",
+    "6 - Mature",
+    "7 - Inactive"
+  ],
+  "pipeline_provider": [
+    "github",
+    "gitlab",
+    "none"
+  ]
+}
