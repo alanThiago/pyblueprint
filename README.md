@@ -25,3 +25,4 @@ cruft create https://github.com/alanThiago/pyblueprint.git
 ## Requirements
 
 - [Cruft](https://github.com/cruft/cruft)
+- [UV](https://docs.astral.sh/uv/)
